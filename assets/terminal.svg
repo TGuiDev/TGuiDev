@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="518" viewBox="0 0 880 518" role="img" aria-label="guilherme@arch — neofetch">
+<title>guilherme@arch — neofetch</title>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Menlo,Consolas,'Liberation Mono',monospace;font-size:14px;fill:#C9D1D9;white-space:pre;font-variant-ligatures:none;font-feature-settings:'liga' 0,'calt' 0}
+  .b{font-weight:700} .blue{fill:#1793D1} .dim{fill:#6E7681} .green{fill:#3FB950} .purple{fill:#BC8CFF}
+  .l{opacity:0;animation:in .3s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateX(-4px)}to{opacity:1;transform:none}}
+  .ch{opacity:0;animation:on 0s linear forwards}
+  @keyframes on{to{opacity:1}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.l,.ch{animation:none;opacity:1}}
+</style>
+<defs>
+  <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#21262D"/><stop offset="1" stop-color="#161B22"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="879" height="517" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h855a12 12 0 0 1 12 12v23.5h-879z" fill="url(#bar)"/>
+<line x1="0.5" y1="36" x2="879.5" y2="36" stroke="#30363D"/>
+<circle cx="22" cy="18" r="6" fill="#FF5F56"/><circle cx="42" cy="18" r="6" fill="#FFBD2E"/><circle cx="62" cy="18" r="6" fill="#27C93F"/>
+<text x="440.0" y="23" text-anchor="middle" class="dim" style="font-size:13px">guilherme@arch: ~</text>
+<text x="24" y="66"><tspan class="green b">guilherme@arch</tspan><tspan class="dim">:</tspan><tspan class="blue b">~</tspan><tspan class="dim">$ </tspan><tspan class="ch" style="animation-delay:0.30s">n</tspan><tspan class="ch" style="animation-delay:0.37s">e</tspan><tspan class="ch" style="animation-delay:0.44s">o</tspan><tspan class="ch" style="animation-delay:0.51s">f</tspan><tspan class="ch" style="animation-delay:0.58s">e</tspan><tspan class="ch" style="animation-delay:0.65s">t</tspan><tspan class="ch" style="animation-delay:0.72s">c</tspan><tspan class="ch" style="animation-delay:0.79s">h</tspan></text>
+<text x="24" y="98" class="l" style="animation-delay:1.21s"><tspan class="blue b">                   -`</tspan></text>
+<text x="24" y="118" class="l" style="animation-delay:1.24s"><tspan class="blue b">                  .o+`</tspan></text>
+<text x="24" y="138" class="l" style="animation-delay:1.28s"><tspan class="blue b">                 `ooo/</tspan></text>
+<text x="24" y="158" class="l" style="animation-delay:1.31s"><tspan class="blue b">                `+oooo:</tspan></text>
+<text x="24" y="178" class="l" style="animation-delay:1.35s"><tspan class="blue b">               `+oooooo:</tspan></text>
+<text x="24" y="198" class="l" style="animation-delay:1.39s"><tspan class="blue b">               -+oooooo+:</tspan></text>
+<text x="24" y="218" class="l" style="animation-delay:1.42s"><tspan class="blue b">             `/:-:++oooo+:</tspan></text>
+<text x="24" y="238" class="l" style="animation-delay:1.46s"><tspan class="blue b">            `/++++/+++++++:</tspan></text>
+<text x="24" y="258" class="l" style="animation-delay:1.49s"><tspan class="blue b">           `/++++++++++++++:</tspan></text>
+<text x="24" y="278" class="l" style="animation-delay:1.52s"><tspan class="blue b">          `/+++ooooooooooooo/`</tspan></text>
+<text x="24" y="298" class="l" style="animation-delay:1.56s"><tspan class="blue b">         ./ooosssso++osssssso+`</tspan></text>
+<text x="24" y="318" class="l" style="animation-delay:1.59s"><tspan class="blue b">        .oossssso-````/ossssss+`</tspan></text>
+<text x="24" y="338" class="l" style="animation-delay:1.63s"><tspan class="blue b">       -osssssso.      :ssssssso.</tspan></text>
+<text x="24" y="358" class="l" style="animation-delay:1.67s"><tspan class="blue b">      :osssssss/        osssso+++.</tspan></text>
+<text x="24" y="378" class="l" style="animation-delay:1.70s"><tspan class="blue b">     /ossssssss/        +ssssooo/-</tspan></text>
+<text x="24" y="398" class="l" style="animation-delay:1.73s"><tspan class="blue b">   `/ossssso+/:-        -:/+osssso+-</tspan></text>
+<text x="24" y="418" class="l" style="animation-delay:1.77s"><tspan class="blue b">  `+sso+:-`                 `.-/+oso:</tspan></text>
+<text x="24" y="438" class="l" style="animation-delay:1.81s"><tspan class="blue b"> `++:.                           `-/+/</tspan></text>
+<text x="24" y="458" class="l" style="animation-delay:1.84s"><tspan class="blue b"> .`                                 `/</tspan></text>
+<text x="360.0" y="98" class="l" style="animation-delay:1.36s"><tspan class="blue b">guilherme</tspan><tspan class="dim">@</tspan><tspan class="blue b">TGuiDev</tspan></text>
+<text x="360.0" y="118" class="l" style="animation-delay:1.45s"><tspan class="dim">─────────────────</tspan></text>
+<text x="360.0" y="138" class="l" style="animation-delay:1.54s"><tspan class="blue b">OS</tspan>: Arch Linux x86_64 (btw)</text>
+<text x="360.0" y="158" class="l" style="animation-delay:1.63s"><tspan class="blue b">Host</tspan>: Brazil</text>
+<text x="360.0" y="178" class="l" style="animation-delay:1.72s"><tspan class="blue b">Role</tspan>: Developer</text>
+<text x="360.0" y="198" class="l" style="animation-delay:1.81s"><tspan class="blue b">Focus</tspan>: Node.js · Automation · Bots</text>
+<text x="360.0" y="218" class="l" style="animation-delay:1.90s"><tspan class="blue b">Learning</tspan>: Python · IoT</text>
+<text x="360.0" y="238" class="l" style="animation-delay:1.99s"><tspan class="blue b">Project</tspan>: TEC - Todas Essas Coisas</text>
+<text x="360.0" y="258" class="l" style="animation-delay:2.08s"><tspan class="blue b">Editor</tspan>: VS Code</text>
+<text x="360.0" y="278" class="l" style="animation-delay:2.17s"><tspan class="blue b">Uptime</tspan>: always curious</text>
+<text x="360.0" y="298" class="l" style="animation-delay:2.26s"><tspan class="blue b">Hobby</tspan>: skateboarding</text>
+<text x="360.0" y="318" class="l" style="animation-delay:2.35s"><tspan class="blue b">Help</tspan>: ask me anything, happy to help</text>
+<text x="360.0" y="338" class="l" style="animation-delay:2.44s"><tspan class="blue b">Contact</tspan>: guilhermeportilhocontato@gmail.com</text>
+<g class="l" style="animation-delay:2.53s"><rect x="360.0" y="364" width="24" height="16" rx="2" fill="#484F58"/><rect x="386.0" y="364" width="24" height="16" rx="2" fill="#FF7B72"/><rect x="412.0" y="364" width="24" height="16" rx="2" fill="#3FB950"/><rect x="438.0" y="364" width="24" height="16" rx="2" fill="#D29922"/><rect x="464.0" y="364" width="24" height="16" rx="2" fill="#1793D1"/><rect x="490.0" y="364" width="24" height="16" rx="2" fill="#BC8CFF"/><rect x="516.0" y="364" width="24" height="16" rx="2" fill="#39C5CF"/><rect x="542.0" y="364" width="24" height="16" rx="2" fill="#C9D1D9"/></g>
+<text x="24" y="492" class="l" style="animation-delay:2.93s"><tspan class="green b">guilherme@arch</tspan><tspan class="dim">:</tspan><tspan class="blue b">~</tspan><tspan class="dim">$ </tspan><tspan class="cur">█</tspan></text>
+</svg>
